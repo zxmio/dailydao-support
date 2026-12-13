@@ -21,3 +21,6 @@ p{margin:.3rem 0 .8rem;color:var(--muted);overflow-wrap:anywhere}
 footer{padding:1.5rem 0 2rem;border-top:1px solid var(--line);font-size:.78rem;color:var(--muted)}
 [lang=en]{font-family:system-ui,sans-serif;line-height:1.7}
 @media(max-width:32rem){header{padding:1.3rem 0;gap:.9rem}nav{width:100%;justify-content:flex-start}footer{gap:.6rem}}
+
+section[id]{scroll-margin-top:1.2rem}nav{gap:.65rem 1rem} [lang=zh-Hant]{font-family:"Songti TC","Noto Serif CJK TC",Georgia,serif}
+@media(max-width:24rem){nav{gap:.6rem;font-size:.83rem;letter-spacing:0}}
